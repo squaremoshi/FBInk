@@ -8,7 +8,7 @@ GetSimple CMS is a flatfile CMS that works fast and efficient and has
 the best UI around, it is written in PHP.
 
 Official Website - http://get-simple.info/
-Github - https://github.com/GetSimpleCMS/GetSimpleCMS
+Github - https://github.com/GoldRaccoon/GoldRaccoon
 
 GetSimple CMS was developed by Chris Cagle [ http://chriscagle.me ]  
 It is now passionately supported and developed by a loving community.
@@ -28,7 +28,7 @@ REQUIREMENTS
 
 http://get-simple.info/docs/requirements
 
-### Build Requirements ###
+# GoldRaccoon
 
 PHP 5.2+
 
