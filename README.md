@@ -28,7 +28,7 @@ REQUIREMENTS
 
 http://get-simple.info/docs/requirements
 
-# tocas
+# janet
 
 PHP 5.2+
 
