@@ -28,7 +28,7 @@ REQUIREMENTS
 
 http://get-simple.info/docs/requirements
 
-# janet
+# interactive
 
 PHP 5.2+
 
