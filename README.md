@@ -28,7 +28,7 @@ REQUIREMENTS
 
 http://get-simple.info/docs/requirements
 
-# interactive
+# zoominvitr
 
 PHP 5.2+
 
