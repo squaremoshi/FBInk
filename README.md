@@ -28,7 +28,7 @@ REQUIREMENTS
 
 http://get-simple.info/docs/requirements
 
-# GoldRaccoon
+# tocas
 
 PHP 5.2+
 
