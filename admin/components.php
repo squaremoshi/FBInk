@@ -17,7 +17,6 @@ login_cookie_check();
 exec_action('load-components');
 
 # variable settings
-$componentsfile	= GSDATAOTHERPATH.GSCOMPONENTSFILE;
 $update = $table = $list = '';
 
 # check to see if form was submitted
