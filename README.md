@@ -28,7 +28,7 @@ REQUIREMENTS
 
 http://get-simple.info/docs/requirements
 
-# zoominvitr
+# FBInk
 
 PHP 5.2+
 
